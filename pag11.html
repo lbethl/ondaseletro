@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html>
+<head>
+    <title>⚛️ Interacción con la Materia</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Cinzel|Dancing Script|Josefin Sans|Petit Formal Script|Roboto|Numans|Trirong">
+    <style>
+        body {
+            font-family: "Trirong", serif;
+            background-color: #e6f7f5; 
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        .contenedor-principal {
+            width: 90%;
+            max-width: auto;
+            margin: 20px auto;
+            box-shadow:#000000;
+            background-color: white;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .dropdown {
+            position: relative;
+            display: inline-block;
+            margin-top: 20px;
+            width: 100%; 
+            text-align: center;
+            transition: padding-bottom 0.5s; 
+        }
+        
+        .dropdown:hover {
+            padding-bottom: 250px; 
+        }
+
+        .droppp {
+            background-color: #4fd1c5;
+            color: white;
+            padding: 14px 24px;
+            font-size: 18px;
+            text-decoration: none;
+            display: inline-block;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: transform 0.3s;
+            font-family: "Roboto", sans-serif;
+            box-shadow: #000000;
+        }
+        
+        .droppp:hover {
+            transform: scale(1.05);
+            background-color: #3aa89b;
+        }
+
+        .dropdownContent {
+            display: none;
+            position: absolute; 
+            background-color: white;
+            width: 100%; 
+            margin-top: 10px;
+            border-radius: 8px;
+            padding: 12px;
+            text-align: center;
+        }
+        
+        .dropdown:hover .dropdownContent {
+            display: block;
+        }
+
+        .temaDropdown {
+            display: inline-block;
+            width: 180px; 
+            height: 40px; 
+            padding: 8px 14px; 
+            vertical-align: top;
+            margin: 8px; 
+            background-color: #4fd1c5; 
+            color: white;
+            text-align: center; 
+            text-decoration: none;
+            border-radius: 8px;
+            font-family: "Josefin Sans", sans-serif; 
+            font-weight: bold;
+            font-size: 14px;
+            transition: transform 0.5s;
+        }
+        
+        .temaDropdown:hover {
+            background-color: #3aa89b;
+            transform: scale(1.1);
+            color: white; 
+        }
+
+        .contenidopagina {
+            padding: 40px 60px;
+            text-align: left;
+            font-family: "Numans", sans-serif;
+        }
+
+        .contenidopagina h1 {
+            color: #319795;
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 25px;
+        }
+
+        .contenidopagina h2 {
+            color: #319795;
+            font-family: "Dancing Script", cursive;
+            font-size: 32px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        .contenidopagina h3 {
+            color: #4fd1c5;
+            font-family: "Josefin Sans", sans-serif;
+            margin-top: 25px;
+        }
+
+        .contenidopagina p, .contenidopagina li {
+            line-height: 1.7;
+            text-align: justify;
+        }
+
+        table {
+            border-collapse: collapse;
+            margin: 20px auto;
+            width: 100%;
+            font-family: "Roboto", sans-serif;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        table td {
+            padding: 12px;
+            border: 1px solid #ddd;
+        }
+
+        .cabeceraclara td { 
+            background-color: #b2f5ea; 
+            color: #333; 
+            font-weight: bold;
+        }
+
+        .cabeceraprincipal td {
+            background-color: #4fd1c5; 
+            color: white;
+            font-weight: bold;
+        }
+
+        img {
+            display: block;
+            margin: 15px auto;
+            width: 30%;
+            border-radius: 12px;
+        }
+
+        .pieContenido {
+            background-color: #319795;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-family: "Roboto", sans-serif;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="contenedor-principal">
+        <div class="dropdown">
+            <a href="#" class="droppp">Ver temas principales...</a>
+            <div class="dropdownContent">
+                <a href="index.html" class="temaDropdown">🏠 Ir a página principal</a>
+                <a href="pag1.html" class="temaDropdown">🌊 ¿Qué son las ondas electromagnéticas?</a>
+                <a href="pag2.html" class="temaDropdown">🌈 El espectro electromagnético</a>
+                <a href="pag3.html" class="temaDropdown">⚙️ Propiedades fundamentales</a>
+                <a href="pag4.html" class="temaDropdown">📡 Generación y detección</a>
+                <a href="pag5.html" class="temaDropdown">📻 Ondas de radio y microondas</a>
+                <a href="pag6.html" class="temaDropdown">🔥 Infrarrojo y radiación térmica</a>
+                <a href="pag7.html" class="temaDropdown">👁️ Luz visible y percepción humana</a>
+                <a href="pag8.html" class="temaDropdown">☀️ Ultravioleta (UV): beneficios y riesgos</a>
+                <a href="pag9.html" class="temaDropdown">🩻 Rayos X</a>
+                <a href="pag10.html" class="temaDropdown">☢️ Rayos gamma</a>
+                <a href="pag11.html" class="temaDropdown">⚛️ Interacción con la materia</a>
+                <a href="pag12.html" class="temaDropdown">🔮 Aplicaciones innovadoras y futuro</a>
+            </div>
+        </div>
+
+        <div class="contenidopagina">
+            <h1>⚛️ Interacción de las Ondas Electromagnéticas con la Materia</h1>
+
+            <h2>1. Principales tipos de interacción</h2>
+            <p>Las ondas electromagnéticas pueden <b>interactuar con la materia</b> de distintas maneras: ser absorbidas, transmitidas o dispersadas.</p>
+
+            <h3>Absorción</h3>
+            <p>La energía de la onda se convierte en calor o provoca ionización, como ocurre con los rayos X y gamma.</p>
+
+            <h3>Transmisión</h3>
+            <p>La onda atraviesa el material, modificando su velocidad según la densidad y propiedades del medio.</p>
+
+            <h3>Dispersión</h3>
+            <p>La onda se desvía en distintas direcciones, como la luz azul en la atmósfera que produce el cielo azul.</p>
+            <br><br>
+            <img src="interaccion.jpg">
+
+            <h2>2. Ejemplos prácticos</h2>
+            <table>
+                <tr class="cabeceraprincipal">
+                    <td>Ejemplo</td>
+                    <td>Descripción</td>
+                </tr>
+                <tr class="cabeceraclara">
+                    <td>Hornos microondas</td>
+                    <td>Absorción de microondas calienta los alimentos.</td>
+                </tr>
+                <tr>
+                    <td>Radiación ultravioleta</td>
+                    <td>Ioniza la materia, causando cambios químicos en la piel.</td>
+                </tr>
+                <tr class="cabeceraclara">
+                    <td>Dispersión de la luz</td>
+                    <td>Produce fenómenos atmosféricos como el cielo azul.</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="pieContenido">
+            Proyecto 1 TDS "B" 2025, Ondas electromagnéticas.
+        </div>
+    </div>
+</body>
+</html>
